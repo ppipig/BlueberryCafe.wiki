@@ -1,1 +1,1 @@
-Welcome to the BlueberryCafe wiki!
+Welcome to the BlueberryCafe
